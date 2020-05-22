@@ -31,7 +31,7 @@ Create a class with the name specified in the **Apex Class** field of the Custom
 * **setup** for the data preparation. This method selects the records on which working and performs the queries.
 * **execute** for the logic. This method performs the work on the records, the DML operations and the callouts. 
 ``` apex
-public without sharing class synchContact extends TriggerLayer
+public without sharing class SynchContact extends TriggerLayer
 {
     /*
     *   Contacts that must be updated.
