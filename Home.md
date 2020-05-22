@@ -1,4 +1,4 @@
-# Introduction
+# Welcome to triggerByLayers package!
 ### Background
 Salesforce allows to do a lot with simple, point and click functionalities: validation rule, lightning flow, process builder - just to mention a few of them. This is great because small projects can be done without a line of code. On the other hands, for medium-large sized projects Apex code becomes essential, and Apex triggers grow to encapsulate different functionalities: from related-objects complex logics to integrations with external systems. Organizing Apex code with patterns becomes a key point to succeed in large projects with tens of integrations. Apex is an object oriented language that allows polymorphism: this is enough to design proper code architectures.
 
