@@ -7,5 +7,7 @@ Different patterns for Apex triggers are available on the web. They are based on
 ### Our solution
 This package aims to provide a small and easy to understand architecture for triggers. The principle is to organize the code by functionalities enforcing the single responsibility principle. A class does make sense only if it performs one thing - and it performs this thing well. The idea is to subdivide the contexts of Apex triggers in single independent computing units with a precise order of execution. Each computing unit can be simply deactivated in the platform, without code modifications.
 
-The complexity concerning context, execution order, activation/deactivation is shifted from code to a custom metadata, where the single units of code (we call them "Layers") are registered. In that way, a technical leader designs the functionality placing it in the right context, and the developer works only on the Layer. 
+The complexity concerning context, execution order, activation/deactivation is shifted from code to a custom metadata, where the single units of code (we call them "Layers") are registered. In that way, a technical leader designs the functionality placing it in the right context, and the developer works only on the Layer: a class with a precise structure.
+
+This wiki takes you through setting up a trigger with a layer. More details concerning the metadata of the package are available for a deepening understanding.
 
