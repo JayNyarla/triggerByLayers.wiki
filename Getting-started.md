@@ -19,7 +19,7 @@ trigger AccountTrigger on Account (after update) {
 ## Register the layer
 Go to **Setup/Custom Metadata Types/Trigger Layer Table/Manage Records**. Press **New** to create a new record and configure it. 
 
-The image below shows the record creation. The fields **Object** and **Context** refer to the object of the trigger and its context. The flag **is Active** allows to deactivate the layer, the **Apex Class** field must contain the name of the class with the layer.
+The image below shows the record creation. The fields **Object** and **Context** refer to the object of the trigger and its context. The flag **is Active** allows to deactivate the layer, the **Apex Class** field must contain the name of the class with the layer. The **Execution Order** field is an integer indicating the position of the layer in the Apex transaction.
 
 Press **Save** when the fields are configured.
 
