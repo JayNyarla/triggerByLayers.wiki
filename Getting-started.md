@@ -66,7 +66,6 @@ public without sharing class synchContact extends TriggerLayer
             update conUpdate;
         }
     }
-
 }
 ```
 
