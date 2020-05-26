@@ -72,8 +72,8 @@ public without sharing class synchContact extends TriggerLayer
 
 Some notes:
  
-* Dividing the code in two methods is important: it helps the developer to think in the right way. All logics on Apex fall in this structure.
-* The records on which working are stored in proper containers as private attributes.
+* Dividing the code in two methods is important: it helps the developer think in the right way. All logics on Apex fall in this structure.
+* The records to work on are stored in proper containers as private attributes.
 * The records of the trigger are available accessing the properties **newMap** and **oldMap** of the abstract class **TriggerLayer**. A drawback is the need of casting these maps for an easy use. This is due to the absence of generics in Apex.
 
 ## Conclusion
