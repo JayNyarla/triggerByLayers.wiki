@@ -73,7 +73,7 @@ Some notes:
  
 * Dividing the code in two methods is important: it helps the developer think in the right way. All logics on Apex fall in this structure.
 * The records to work on are stored in proper containers as private attributes.
-* The records of the trigger are available accessing the properties **newMap** and **oldMap** of the abstract class **TriggerLayer**. A drawback is the need of casting these maps for an easy use. This is due to the absence of generics in Apex.
+* The records of the trigger are available accessing the properties **newMap**, **oldMap**, **newList**, **oldList** of the abstract class **TriggerLayer**. A drawback is the need of casting these container for an easy use. This is due to the absence of generics in Apex.
 
 ## Conclusion
 At this point the trigger and the layer are properly configured and running. Any time a functionality has to be added in trigger, a proper layer will be created and registered. In this way the custom metadata grows leaving the code clean and efficient, allowing to easily deactivate no longer needed layers and change the execution order.
